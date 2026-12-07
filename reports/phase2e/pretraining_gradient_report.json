@@ -1,0 +1,9 @@
+{
+  "ir_encoder": 0.44606,
+  "pmw_encoder": 1.01877,
+  "gprof_encoder": 0.446889,
+  "radar_encoder": 0.445325,
+  "env_encoder": 0.447102,
+  "fusion": 0.446591,
+  "recon_head": 0.260084
+}
